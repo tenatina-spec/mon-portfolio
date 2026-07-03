@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Rakotonirina Fetraniaina Tenatina</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="about.html">À propos</a></li>
+          <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h2 class="section-title text-center">
+        Entrer en <span class="accent">contact</span>
+      </h2>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>TRAVAILLONS ENSEMBLE</h2>
+          <p>
+            Vous avez un projet en tête ? Je suis toujours ouvert à de nouvelles
+            opportunités, à des collaborations ou simplement à une bonne
+            discussion autour du design et de la technologie.
+          </p>
+
+          <div class="contact-row">
+            <div class="contact-icon">✉</div>
+            <div>
+              <div class="label">Envoyez-moi un e-mail</div>
+              <a class="value" href="mailto:fetra.tenatina@gmail.com">fetra.tenatina@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon">☎</div>
+            <div>
+              <div class="label">Appelez-moi</div>
+              <a class="value" href="tel:+261345058538">+261 34 50 585 38</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon">⌖</div>
+            <div>
+              <div class="label">Localisation</div>
+              <div class="value">301 Fianarantsoa</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="form" novalidate>
+          <div class="field">
+            <label for="name">Votre nom</label>
+            <input id="name" name="name" type="text" placeholder="Votre nom" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Adresse e-mail</label>
+            <input id="email" name="email" type="email" placeholder="Adresse e-mail@gmail.com" required />
+          </div>
+
+          <div class="field">
+            <label for="subject">Sujet du projet</label>
+            <input id="subject" name="subject" type="text" placeholder="Votre projet" required />
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Parlez-moi des détails de votre projet…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Envoyer un message →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span data-year></span> Rakotonirina Fetraniaina Tenatina — Tous droits réservés.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

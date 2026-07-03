@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Rakotonirina Fetraniaina Tenatina</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="about.html">À propos</a></li>
+          <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section text-center">
+      <h2 class="section-title">Mon <span class="accent">Portfolio</span></h2>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">ALL PROJECTS</button>
+        <button class="filter" data-filter="web">WEB DESIGN</button>
+        <button class="filter" data-filter="dev">DEVELOPMENT</button>
+        <button class="filter" data-filter="mobile">MOBILE APPS</button>
+      </div>
+
+      <div class="projects" style="text-align:left">
+
+        <article class="project" data-cat="dev">
+          <div class="project-thumb">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80&auto=format&fit=crop"
+                 alt="Fintech Dashboard" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-cat">DEVELOPMENT</span>
+            <h3>Fintech Dashboard</h3>
+            <p>Tableau de bord d’analyse financière complet avec visualisation et sécurité avancée.</p>
+            <a href="#" class="project-link">VIEW PROJECT →</a>
+          </div>
+        </article>
+
+        <article class="project" data-cat="mobile">
+          <div class="project-thumb">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=900&q=80&auto=format&fit=crop"
+                 alt="FitLife Tracking App" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-cat">MOBILE APPS</span>
+            <h3>FitLife Tracking App</h3>
+            <p>Application de fitness pour suivre entraînements, nutrition et santé avec ergonomie sociale.</p>
+            <a href="#" class="project-link">VIEW PROJECT →</a>
+          </div>
+        </article>
+
+        <article class="project" data-cat="web">
+          <div class="project-thumb">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&q=80&auto=format&fit=crop"
+                 alt="Luxe Fashion Store" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-cat">WEB DESIGN</span>
+            <h3>Luxe Fashion Store</h3>
+            <p>Plateforme e-commerce de mode haut de gamme axée sur l’élégance et la fluidité.</p>
+            <a href="#" class="project-link">VIEW PROJECT →</a>
+          </div>
+        </article>
+
+        <article class="project" data-cat="dev">
+          <div class="project-thumb">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=80&auto=format&fit=crop"
+                 alt="Social Analytics Tool" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-cat">DEVELOPMENT</span>
+            <h3>Social Analytics Tool</h3>
+            <p>Outil SaaS pour gérer l’engagement réseaux sociaux et générer des rapports.</p>
+            <a href="#" class="project-link">VIEW PROJECT →</a>
+          </div>
+        </article>
+
+        <article class="project" data-cat="web">
+          <div class="project-thumb">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=900&q=80&auto=format&fit=crop"
+                 alt="Neon Tech Identity" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-cat">BRANDING</span>
+            <h3>Neon Tech Identity</h3>
+            <p>Identité de marque tech : logos, guidelines et supports marketing alignés.</p>
+            <a href="#" class="project-link">VIEW PROJECT →</a>
+          </div>
+        </article>
+
+        <article class="project" data-cat="mobile">
+          <div class="project-thumb">
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=900&q=80&auto=format&fit=crop"
+                 alt="Smart Home Control" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <span class="project-cat">MOBILE APPS</span>
+            <h3>Smart Home Control</h3>
+            <p>Interface IoT pour piloter éclairage, température et sécurité depuis le mobile.</p>
+            <a href="#" class="project-link">VIEW PROJECT →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span data-year></span> Rakotonirina Fetraniaina Tenatina — Tous droits réservés.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
